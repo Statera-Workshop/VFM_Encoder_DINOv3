@@ -1,0 +1,34 @@
+{
+  "model": "vfm_dinov3",
+  "group": "VFM",
+  "stage": "S-infer",
+  "metric": "kNN20_FL36crops",
+  "value": 0.776,
+  "baseline": 0.027777777777777776,
+  "criteria": {
+    "metric_min": 0.1
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-15 10:45:54",
+  "extra": {
+    "item": "DINOv3",
+    "timm": "vit_base_patch16_dinov3.lvd1689m",
+    "timm_version": "1.0.32",
+    "input_size": 256,
+    "feat_dim": 768,
+    "params_m": 85.6,
+    "finite": true,
+    "crops_per_s": 325.1,
+    "train_crops": 6000,
+    "test_crops": 2000,
+    "pixel_knn": 0.7465,
+    "peak_vram_gb": 0.99,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.026,
+  "end": "2026-12-15 10:47:26"
+}
